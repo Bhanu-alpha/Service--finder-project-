@@ -1,1 +1,3 @@
-service findeer the app is about to the users to easily fond workers like carpenters, electricians, plumbers etc
+ The app is about to help the workers easily to find nearby services..
+ Like carpenters,electricians,plumbers,etc..
+ 
